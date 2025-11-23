@@ -1,0 +1,2 @@
+RayTask es una aplicación web full-stack diseñada para gestionar tareas personales de manera simple y eficiente.
+La plataforma permite que los usuarios creen, visualicen, editen y eliminen tareas, manteniendo un registro organizado de sus actividades diarias.
